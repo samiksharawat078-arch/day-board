@@ -4,9 +4,9 @@ A to-do board in plain JavaScript: add, edit, tick off, delete and filter tasks,
 
 **Built for:** Workora Web Development, Task 3 (Interactive Task Board in JavaScript)
 
-**See it live:** PASTE YOUR LIVE ADDRESS HERE
+**See it live:**  https://samiksharawat078-arch.github.io/day-board/
 
-![Day Board in a browser](screenshot.png)
+![Day Board in a browser](image2.png)
 
 ## What it does
 
@@ -26,10 +26,8 @@ You need Node.js 20 or newer for the small web server and the checks. There is n
 3. Run the checks: `node check.mjs`.
 
 ## How I checked it
-
-- `node check.mjs` runs the checks that came with the task.
-- WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
+- node check.mjs passed all checks.
+- I tested adding, editing, completing, deleting and filtering tasks, clearing completed tasks, and refreshing to check that tasks stayed saved.
 
 ## What this project taught me
-
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to use JavaScript to add, update, filter and save tasks. The hardest part was keeping the task list and its controls in sync when something changed. Next, I want to improve the design and add another useful feature.
