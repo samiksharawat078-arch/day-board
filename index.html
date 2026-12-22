@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day Board - a to-do list that remembers</title>
+  <meta name="description" content="Day Board: add, edit, tick off and filter the day's tasks. They stay in your browser after a refresh.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main class="board">
+    <header class="board-head">
+      <img src="favicon.svg" alt="" width="40" height="40">
+      <div>
+        <h1>Day Board</h1>
+        <p class="today" id="today">Today</p>
+      </div>
+    </header>
+
+  
+         <form id="new-task" class="new-task" >
+
+          <label for="task-text">New task </label>
+          <input type="text" 
+                 id="task-text"
+                 name="text"  
+                 required
+                 maxlength="120" 
+                 autocomplete="off"
+          >
+          <button type="submit">Add</button>
+
+         </form>
+
+         <p id="status" class="status" role="status"></p>
+
+         <div class="filters" role="group" aria-label="Show" >
+
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="active" aria-pressed="false">Active</button>
+          <button type="button" data-filter="done" aria-pressed="false">Done </button>
+
+         </div>
+         <ul id="task-list" class="task-list"></ul>
+         <p id="empty" class="empty">No task yet .</p>
+
+
+  </main>
+
+  <p class="made-up">Day Board keeps your tasks in this browser only: nothing is sent anywhere.</p>
+  <p id="todo-note" class="todo-note" hidden></p>
+
+  <footer class="board-foot">
+
+    <p id="count"></p>
+    <button type="button" id="clear-done" class="link-button">clear Done</button>
+  </footer>
+</body>
+</html>
